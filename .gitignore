@@ -1,0 +1,44 @@
+# KiCad
+*-backups/
+_autosave-*
+*.kicad_prl
+*.kicad_pcb-bak
+*-bak.kicad_*
+*.bak
+*.bck
+~*.lck
+*.lck
+fp-info-cache
+*-cache.lib
+
+# KiCad fabrication output (regeneratable)
+production/
+gerbers/
+*.gbr
+*.drl
+*.pos
+
+# Autorouter
+*.dsn
+*.ses
+
+# Stray git internals
+FETCH_HEAD
+
+# Local tooling / editor
+.claude/
+.vscode/
+.idea/
+
+# Firmware build output
+keebdeck-keyboard-fw/build/
+
+# Stale CubeMX nested project folder
+keebdeck-keyboard-fw/eebdeck-keyboard-fw/
+
+# OS
+Thumbs.db
+.DS_Store
+desktop.ini
+*.swp
+*~
